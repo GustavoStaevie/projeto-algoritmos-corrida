@@ -1,0 +1,28 @@
+# depslib dependency file v1.0
+1764856439 source:c:\raylib\jogo2\jogo certo\main.c
+	"raylib.h"
+	<stdio.h>
+	<math.h>
+	<time.h>
+	"carregar_mapa.h"
+	"rotatepoint.h"
+	"spawncaixa.h"
+	"colisoes.h"
+	"salvarjogo.h"
+	"carregarjogo.h"
+	"resetarjogo.h"
+
+1764855887 c:\raylib\jogo2\jogo certo\rotatepoint.h
+
+1764855887 c:\raylib\jogo2\jogo certo\spawncaixa.h
+
+1764855685 c:\raylib\jogo2\jogo certo\colisoes.h
+
+1764856037 c:\raylib\jogo2\jogo certo\salvarjogo.h
+
+1764856439 c:\raylib\jogo2\jogo certo\carregar_mapa.h
+
+1764856252 c:\raylib\jogo2\jogo certo\carregarjogo.h
+
+1764856252 c:\raylib\jogo2\jogo certo\resetarjogo.h
+

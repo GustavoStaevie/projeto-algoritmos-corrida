@@ -1,0 +1,14 @@
+# Pastas de compilação do Code::Blocks
+bin/
+obj/
+
+# Arquivos executáveis e objetos
+*.exe
+*.o
+
+# Arquivos temporários e de configuração local do Code::Blocks
+*.layout
+*.depend
+
+# Arquivos de save do jogador
+savegame.bin
